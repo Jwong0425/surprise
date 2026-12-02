@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f6">
+  <meta name="description" content="A little birthday surprise made with love.">
+  <title>For My Favorite Girl ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="corner-bow bow-top" aria-hidden="true">୨୧</div>
+  <div class="corner-bow bow-bottom" aria-hidden="true">୨୧</div>
+  <div class="floating-hearts" aria-hidden="true">♡　♡　୨୧　♡　♡</div>
+
+  <main>
+    <!-- STAGE 1: THE ENVELOPE -->
+    <section id="envelope-screen" class="screen active" aria-labelledby="welcome-title">
+      <p class="eyebrow">A little something, made just for you</p>
+      <h1 id="welcome-title">Happy 21st Birthday,<br><em>my love</em> ♡</h1>
+      <p class="intro-copy">I have a few memories to share<br>and a little something to say.</p>
+
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope" aria-hidden="true">
+          <div class="envelope-back"></div>
+          <div class="letter-peek">For my favorite girl <span>♡</span></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">♡</div>
+        </div>
+      </div>
+
+      <button id="open-button" class="primary-button" type="button">Open your letter <span>♡</span></button>
+      <p class="soft-note">Made with all my love, just for you</p>
+    </section>
+
+    <!-- STAGE 2: YOUR PHOTOS -->
+    <section id="slideshow-screen" class="screen" aria-labelledby="memories-title" aria-live="polite">
+      <p class="eyebrow">Little pieces of us</p>
+      <h2 id="memories-title">My favorite memories <span>♡</span></h2>
+      <p class="section-intro">Every picture holds a moment I’m glad I got to share with you.</p>
+
+      <div class="photo-stage">
+        <div class="tape tape-left" aria-hidden="true"></div>
+        <div class="tape tape-right" aria-hidden="true"></div>
+        <figure class="polaroid" id="polaroid">
+          <img id="slide-image" src="images/memory-01.jpg" alt="A memory together">
+          <figcaption id="slide-caption">A moment with you ♡</figcaption>
+        </figure>
+      </div>
+
+      <p class="memory-note" id="memory-text">One of the many moments I want to remember.</p>
+      <div class="photo-controls">
+    <button id="prev-button" class="photo-button" type="button">
+        ← Previous
+    </button>
+
+    <button id="next-button" class="photo-button" type="button">
+        Next Photo →
+    </button>
+</div>
+      <div class="slideshow-meta">
+        <span id="counter">1 / 12</span>
+        <div class="progress-track" aria-label="Slideshow progress">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <p class="soft-note">Take your time — there's a little more at the end</p>
+      <button id="letter-button" class="primary-button" type="button" hidden>Read your birthday letter <span>♡</span></button>
+    </section>
+
+    <!-- STAGE 3: THE LETTER -->
+    <section id="letter-screen" class="screen letter-screen" aria-labelledby="letter-title">
+      <p class="eyebrow">A few words from my heart</p>
+      <h2 id="letter-title">To my beautiful girl <span>♡</span></h2>
+
+      <article class="love-letter">
+        <div class="letter-decoration" aria-hidden="true">୨୧</div>
+        <p class="salutation">My love,</p>
+
+        <div class="letter-content">
+    <p>Happy 21st bbg! I can't believe it... You can now join me in being old :D YAYYYYY! Today is a special day, so let's make it one to remember.</p>
+
+    <p>Time has flown by so fast. I can't believe it's been over 10 years since we first met. The Florida trip is a memory to cherish. We connected instantly and started goofing around. From the fake vlogs we would make in the car, messing around in the pool, and just being goofy in general. Who would've thought that our friendship would bloom into what we are today? From best friends to lovers.</p>
+
+    <p>We have gone through so much together. Many great moments and many bad moments, but they have shaped us into what we are today, and I am forever grateful for you and us.</p>
+
+    <p>Here's to growing old together and continuing to learn about each other. Here's to overcoming whatever obstacles come our way. You are the only person I want to share a life with, and I look forward to what the future holds for us.</p>
+
+    <p>But for now, this is a day to celebrate a special someone. SO LET'S LIVE IT UP! ♡</p>
+</div>
+
+        <p class="closing">Happy birthday, Tram Anh.</p>
+        <p class="signoff">I love you more than words can say,</p>
+        <p class="signature">Forever yours, Jaden♡</p>
+        <div class="letter-footer" aria-hidden="true">with all my love · ୨୧ · always</div>
+      </article>
+
+      <p class="final-message">Here's to you, to us, and to all the memories still waiting to be made. ♡</p>
+    </section>
+  </main>
+
+  <audio id="background-music" loop preload="metadata">
+    <source src="music/music.mp3" type="audio/mpeg">
+  </audio>
+  <button id="music-button" class="music-button" type="button" aria-pressed="false">♫ Play music</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
